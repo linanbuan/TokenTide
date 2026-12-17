@@ -1,0 +1,9 @@
+*
+!/.gitignore
+!/Cargo.toml
+!/Cargo.lock
+!/README.md
+!/src/
+!/src/ui/
+!/src/*.rs
+!/src/ui/*.rs
